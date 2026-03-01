@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset=" UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="asset/css/VeilleStyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Api</title>
+</head>
+
+<body>
+
+    <header class="header" id="acceuil">
+        <div></div>
+        <nav class="navbar">
+
+            <div class="nav-links" id="nav-links">
+
+                <a href="#"><i class="fa-brands fa-python"></i> Python</a>
+                <a href="#"><i class="fa-brands fa-html5"></i> Html</a>
+                <a href="#"><i class="fa-brands fa-js"></i> JavaScript</a>
+                <a href="#"><i class="fa-brands fa-react"></i> React</a>
+                <a href="#"><i class="fa-brands fa-css3"></i> Css</a>
+                <a href="#"><i class="fa-brands fa-angular"></i> Agularn</a>
+                <a href="#"><i class="fa-brands fa-php"></i> Php </a>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <!----------------PAGE D'ACCEUIL---------------->
+
+
+
+    <section class="Acceuil" id="home">
+        <div class="contenu-acceuil">
+            <h1>Veille sur les </h1>
+            <h2>Api</h2>
+
+    </section>
+    <main>
+
+
+        <section>
+            <h2 id="electricite">Api</h2>
+            <img src="asset/images/technologie.jpg" alt="image des technologies web">
+            <h3>Definition </h3>
+
+            <p>
+                Une API (Application Programming Interface) est un pont qui permet à une application
+                de communiquer avec un service externe pour obtenir des données ou utiliser des fonctionnalités
+                sans avoir à tout coder soi-même.
+            </p>
+            <p><strong>Exemple :</strong> Une API météo permet de récupérer la température et les prévisions pour
+                une ville donnée.</p>
+
+
+
+            <h3>Pourquoi utiliser les API</h3>
+            <p>
+                Une API (Application Programming Interface) permet à ton application de communiquer avec un service
+                externe pour obtenir des données ou utiliser des fonctionnalités déjà existantes.
+                Elle te fait gagner du temps, sécurise les échanges, standardise les données et rend ton projet évolutif
+                et interconnecté.
+                Par exemple, pour afficher la météo dans ton application, tu n’as pas besoin de collecter toi-même les
+                données : ton app envoie une requête via l’API à un service météo et reçoit directement les
+                informations.
+            </p>
+
+
+            <h3>Comment utiliser une Api</h3>
+            <p>
+                Pour utiliser une API, il faut d’abord choisir le service dont on a besoin et lire sa documentation pour
+                connaître les endpoints et paramètres. Ensuite, on obtient une clé API pour authentifier l’application.
+                On envoie des requêtes HTTP (comme GET ou POST) vers l’API et on reçoit des données souvent au format
+                JSON.
+                Ces données peuvent ensuite être traitées et affichées dans l’application.
+                Il est important de sécuriser la clé API, de gérer les erreurs et de respecter les limites
+                d’utilisation.
+            </p>
+            <h4>Clés API</h4>
+            <p>
+                Une clé API est un identifiant unique qui permet à ton application de se connecter à une API.
+                Elle sert à authentifier ton application auprès du service, à contrôler l’accès et à protéger les
+                données.
+                Sans clé API valide, la plupart des APIs refuseront les requêtes.
+                Il est important de ne jamais partager cette clé publiquement et de la garder sécurisée.
+            </p>
+            <h4>HTML</h4>
+
+
+
+            <h3>type d'api</h3>
+            <p>
+                Les APIs existent sous différents formats et technologies :<br>
+                <strong>REST :</strong> simple, rapide, utilisé presque partout. <em>Exemple :</em>
+                <strong>OpenWeatherMap, Spotify API</strong>.<br>
+                <strong>SOAP :</strong> strict et sécurisé, idéal pour banques ou entreprises. <em>Exemple :</em>
+                <strong>API bancaire de PayPal, services SOAP bancaires</strong>.<br>
+                <strong>GraphQL :</strong> flexible, tu récupères seulement ce dont tu as besoin. <em>Exemple :</em>
+                <strong>GitHub GraphQL API, Shopify GraphQL API</strong>.<br>
+                <strong>WebSocket :</strong> pour les données en temps réel. <em>Exemple :</em> <strong>API de chat en
+                    direct, notifications en temps réel, cours de bourse en direct</strong>.
+            </p>
+            <table class="api-table">
+                <thead>
+                    <tr>
+                        <th>API</th>
+                        <th>Utilité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>OpenWeatherMap</td>
+                        <td>Récupérer la météo actuelle et les prévisions</td>
+                    </tr>
+                    <tr>
+                        <td>WeatherAPI</td>
+                        <td>Température, humidité, alertes météo</td>
+                    </tr>
+                    <tr>
+                        <td>Google Maps</td>
+                        <td>Afficher des cartes, itinéraires, géolocalisation</td>
+                    </tr>
+                    <tr>
+                        <td>Mapbox</td>
+                        <td>Cartes interactives et personnalisées</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Section Réseaux sociaux / Communication -->
+            <h2> Réseaux sociaux / Communication</h2>
+            <table class="api-table">
+                <thead>
+                    <tr>
+                        <th>API</th>
+                        <th>Utilité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Facebook Graph API</td>
+                        <td>Publier, récupérer des posts, statistiques</td>
+                    </tr>
+                    <tr>
+                        <td>Instagram Graph API</td>
+                        <td>Infos sur les publications et stories</td>
+                    </tr>
+                    <tr>
+                        <td>Twitter API</td>
+                        <td>Publier, lire tweets, analyser tendances</td>
+                    </tr>
+                    <tr>
+                        <td>Twilio</td>
+                        <td>Envoyer SMS, notifications, appels</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Section Paiement / E-commerce -->
+            <h2>Paiement / E-commerce</h2>
+            <table class="api-table">
+                <thead>
+                    <tr>
+                        <th>API</th>
+                        <th>Utilité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Stripe</td>
+                        <td>Gestion des transactions et abonnements</td>
+                    </tr>
+                    <tr>
+                        <td>PayPal</td>
+                        <td>Paiements sécurisés pour boutiques et apps</td>
+                    </tr>
+                    <tr>
+                        <td>Flutterwave</td>
+                        <td>Paiements mobiles et en ligne sécurisés</td>
+                    </tr>
+                    <tr>
+                        <td>Shopify API</td>
+                        <td>Gestion produits, commandes, inventaire</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Section Musique / Vidéo / Médias -->
+            <h2> Musique / Vidéo / Médias</h2>
+            <table class="api-table">
+                <thead>
+                    <tr>
+                        <th>API</th>
+                        <th>Utilité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Spotify API</td>
+                        <td>Infos artistes, playlists, titres</td>
+                    </tr>
+                    <tr>
+                        <td>Deezer API</td>
+                        <td>Recherche et intégration musicale</td>
+                    </tr>
+                    <tr>
+                        <td>YouTube Data API</td>
+                        <td>Récupérer vidéos, metadata, statistiques</td>
+                    </tr>
+                    <tr>
+                        <td>Vimeo API</td>
+                        <td>Intégrer et gérer des vidéos</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Section Intelligence artificielle / Analyse -->
+            <h2>Intelligence artificielle / Analyse</h2>
+            <table class="api-table">
+                <thead>
+                    <tr>
+                        <th>API</th>
+                        <th>Utilité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>OpenAI API</td>
+                        <td>Génération de texte, chatbots, IA conversationnelle</td>
+                    </tr>
+                    <tr>
+                        <td>Hugging Face</td>
+                        <td>Analyse de texte, modèles ML</td>
+                    </tr>
+                    <tr>
+                        <td>Google Vision</td>
+                        <td>Reconnaissance d’images, détection d’objets</td>
+                    </tr>
+                    <tr>
+                        <td>Azure Computer Vision</td>
+                        <td>Analyse images et vidéos</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Section Santé / Sport / Fitness -->
+            <h2> Santé / Sport / Fitness</h2>
+            <table class="api-table">
+                <thead>
+                    <tr>
+                        <th>API</th>
+                        <th>Utilité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Fitbit API</td>
+                        <td>Suivi d’activité, pas, sommeil</td>
+                    </tr>
+                    <tr>
+                        <td>Apple Health API</td>
+                        <td>Données santé et activité physique</td>
+                    </tr>
+                    <tr>
+                        <td>Nutritionix API</td>
+                        <td>Infos nutritionnelles sur aliments</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Section Finance / Crypto -->
+            <h2>Finance / Crypto</h2>
+            <table class="api-table">
+                <thead>
+                    <tr>
+                        <th>API</th>
+                        <th>Utilité</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Alpha Vantage</td>
+                        <td>Cours boursiers, indicateurs</td>
+                    </tr>
+                    <tr>
+                        <td>CoinGecko API</td>
+                        <td>Cotations crypto-monnaies, historiques</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3> Précautions </h3>
+            <p>
+                Les APIs sont très utiles, mais elles ne sont pas automatiquement sans danger.
+                Une API mal sécurisée peut exposer des données sensibles, tomber en panne, dépasser les quotas ou même
+                être exploitée pour des attaques comme l’injection de code.
+                Pour sécuriser ton site, il est recommandé d’utiliser HTTPS, de ne jamais mettre la clé API côté client,
+                de valider et nettoyer les données reçues, de gérer les erreurs correctement et de limiter les
+                permissions de chaque clé API.
+                Choisis toujours des APIs fiables et connues pour réduire les risques.
+            </p>
+        </section>
+
+    </main>
+
+
+    <!----------------FOOTER---------------->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Mon Site</h3>
+                <p>API</p>
+            </div>
+
+
+            <div class="footer-section">
+                <div class="footer-links">
+                    <h3>Liens</h3>
+                    <a href="#"><i class="fa-brands fa-python"></i> Python</a>
+                    <a href="#"><i class="fa-brands fa-html5"></i> Html</a>
+                    <a href="#"><i class="fa-brands fa-js"></i> JavaScript</a>
+                    <a href="#"><i class="fa-brands fa-react"></i> React</a>
+                    <a href="#"><i class="fa-brands fa-css3"></i> Css</a>
+                    <a href="#"><i class="fa-brands fa-angular"></i> Agularn</a>
+                    <a href="#"><i class="fa-brands fa-php"></i> Php </a>
+
+
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contacts</h3>
+                <p>
+                    <i class="fa-solid fa-envelope"></i> Email :
+                    <a href="mailto:edgaryao2@gmail.com">edgaryao2@gmail.com</a>
+                </p>
+                <p>
+                    <i class="fa-solid fa-phone"></i> Tél :
+                    <a href="tel:+2250500028163">+2250500028163</a>
+                </p>
+                <p>
+                    <i class="fa-brands fa-github"></i></i> Git hub :
+                    <a href="https://github.com/edgaryao" target="_blank">
+                        https://github.com/edgaryao </a>
+                </p>
+
+            </div>
+
+            <div class="fleche">
+                <a href="#home" title="revenir en haut de la page"><i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 veille1 — Tous droits réservés
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
